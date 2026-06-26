@@ -1,0 +1,15 @@
+ASSISTANT
+Error : 'NoneType' object has no attribute 'replace' 
+
+USER
+Summarize the key concepts
+
+ASSISTANT
+Based on the provided context, here is a summary of the key concepts related to Expert Systems: **What are Expert Systems?**: Expert systems are described as a type of system that mimics human expertise in a specific domain. **Capabilities of Expert Systems**: The capabilities of expert systems are not explicitly mentioned in the provided context. **Components of Expert Systems**: The components of expert systems include: 1. **Knowledge Base**: This is the core component of an expert system, which stores and manages knowledge about a particular domain or problem area. 
+
+USER
+What is Artificial Intelligence?
+
+ASSISTANT
+Artificial intelligence is a science and technology based on disciplines such as Computer Science, Biology, Psychology, Linguistics, Mathematics, and Engineering. A major thrust of AI is in the development of computer functions associated with human intelligence, such as reasoning, learning, and problem solving. 
+

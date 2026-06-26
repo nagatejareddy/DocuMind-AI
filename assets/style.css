@@ -1,0 +1,45 @@
+body{
+    background:#0F172A;
+}
+
+.header{
+    text-align:center;
+    padding:10px;
+    margin-bottom:20px;
+}
+
+.header h1{
+    color:#ffffff;
+    font-size:42px;
+    font-weight:700;
+}
+
+.header p{
+    color:#94A3B8;
+    font-size:18px;
+}
+
+.stMetric{
+    border-radius:15px;
+    padding:15px;
+    background:#1E293B;
+}
+
+.stChatMessage{
+    border-radius:12px;
+}
+
+section[data-testid="stSidebar"]{
+    background:#111827;
+}
+
+.stButton>button{
+    width:100%;
+    border-radius:10px;
+}
+
+.stFileUploader{
+    border:2px dashed #3B82F6;
+    border-radius:12px;
+    padding:10px;
+}
